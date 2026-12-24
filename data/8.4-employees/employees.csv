@@ -1,0 +1,301 @@
+Employee ID,Department,Age group,Workplace score (out of 5),Want to be working here next year
+E001,Sales,50s+,4.0,Yes
+E002,Sales,50s+,3.4,No
+E003,Sales,20s,2.4,Yes
+E004,Sales,50s+,3.1,Yes
+E005,Sales,30s,3.6,Yes
+E006,Sales,40s,4.4,Yes
+E007,Sales,50s+,4.6,Yes
+E008,Sales,20s,3.5,Yes
+E009,Sales,40s,4.1,Yes
+E010,Sales,30s,3.8,Yes
+E011,Sales,30s,3.5,Yes
+E012,Sales,40s,2.2,Yes
+E013,Sales,30s,2.5,No
+E014,Sales,30s,4.1,Yes
+E015,Sales,30s,2.3,Yes
+E016,Sales,20s,3.6,Yes
+E017,Sales,30s,3.2,Yes
+E018,Sales,40s,4.1,Yes
+E019,Sales,50s+,4.1,Yes
+E020,Sales,50s+,3.3,No
+E021,Sales,20s,2.0,No
+E022,Sales,20s,2.2,Yes
+E023,Sales,30s,3.4,Yes
+E024,Sales,40s,3.7,Yes
+E025,Sales,40s,2.8,Yes
+E026,Sales,40s,3.3,Yes
+E027,Sales,30s,3.7,No
+E028,Sales,20s,3.4,Yes
+E029,Sales,30s,3.7,No
+E030,Sales,50s+,5,Yes
+E031,Sales,30s,3.7,Yes
+E032,Sales,20s,3.5,Yes
+E033,Sales,20s,2.3,No
+E034,Sales,50s+,4.8,Yes
+E035,Sales,50s+,2.1,Yes
+E036,Sales,50s+,4.6,Yes
+E037,Sales,40s,4.3,Yes
+E038,Sales,30s,5,Yes
+E039,Sales,20s,1.6,No
+E040,Sales,30s,3.9,Yes
+E041,Sales,20s,3.3,Yes
+E042,Sales,40s,4.1,Yes
+E043,Sales,20s,1.5,Yes
+E044,Sales,30s,4.0,No
+E045,Sales,50s+,4.4,Yes
+E046,Sales,30s,3.4,Yes
+E047,Sales,40s,4.0,Yes
+E048,Sales,40s,3.7,Yes
+E049,Sales,50s+,4.1,Yes
+E050,Sales,50s+,3.7,No
+E051,Sales,20s,2.5,Yes
+E052,Sales,40s,5,Yes
+E053,Sales,40s,3.3,Yes
+E054,Sales,20s,2.9,Yes
+E055,Sales,50s+,4.4,Yes
+E056,Sales,40s,3.3,No
+E057,Sales,30s,4.0,No
+E058,Sales,20s,1,No
+E059,Sales,20s,1.7,No
+E060,Sales,20s,2.9,Yes
+E061,Sales,30s,3.2,Yes
+E062,Sales,50s+,3.5,Yes
+E063,Sales,20s,2.7,Yes
+E064,Sales,40s,3.8,Yes
+E065,Sales,30s,3.4,Yes
+E066,Sales,50s+,3.6,Yes
+E067,Sales,40s,3.0,No
+E068,Sales,30s,2.8,Yes
+E069,Sales,40s,3.0,Yes
+E070,Sales,40s,4.5,Yes
+E071,Sales,30s,3.1,Yes
+E072,Sales,40s,3.7,Yes
+E073,Sales,50s+,4.0,Yes
+E074,Sales,20s,2.3,Yes
+E075,Sales,30s,2.9,Yes
+E076,Sales,20s,2.4,Yes
+E077,Sales,40s,3.9,Yes
+E078,Sales,30s,3.4,Yes
+E079,Sales,20s,2.5,No
+E080,Sales,20s,2.4,Yes
+E081,Sales,20s,3.1,No
+E082,Sales,30s,3.9,No
+E083,Sales,40s,3.4,Yes
+E084,Sales,20s,3.3,Yes
+E085,Sales,20s,2.7,Yes
+E086,Sales,50s+,3.4,Yes
+E087,Sales,20s,1.7,Yes
+E088,Sales,40s,3.9,Yes
+E089,Sales,30s,3.5,Yes
+E090,Sales,20s,2.9,Yes
+E091,Sales,20s,1.6,Yes
+E092,Sales,50s+,3.7,Yes
+E093,Sales,20s,2.6,Yes
+E094,Sales,30s,3.0,Yes
+E095,Sales,20s,3.1,Yes
+E096,Sales,40s,4.0,Yes
+E097,Product Development,20s,3.3,Yes
+E098,Product Development,30s,3.2,No
+E099,Product Development,20s,3.7,Yes
+E100,Product Development,50s+,4.6,Yes
+E101,Product Development,40s,4.1,Yes
+E102,Product Development,50s+,4.6,Yes
+E103,Product Development,30s,3.9,Yes
+E104,Product Development,20s,2.6,Yes
+E105,Product Development,40s,3.2,Yes
+E106,Product Development,40s,3.7,Yes
+E107,Product Development,40s,4.2,Yes
+E108,Product Development,20s,4.2,Yes
+E109,Product Development,20s,4.2,Yes
+E110,Product Development,20s,4.7,Yes
+E111,Product Development,30s,3.8,Yes
+E112,Product Development,50s+,3.4,Yes
+E113,Product Development,30s,5,Yes
+E114,Product Development,40s,4.4,No
+E115,Product Development,50s+,3.3,No
+E116,Product Development,40s,3.6,Yes
+E117,Product Development,30s,3.7,Yes
+E118,Product Development,30s,4.0,Yes
+E119,Product Development,40s,3.4,Yes
+E120,Product Development,50s+,3.7,Yes
+E121,Product Development,20s,2.6,Yes
+E122,Product Development,40s,3.6,Yes
+E123,Product Development,40s,3.8,Yes
+E124,Product Development,30s,3.8,No
+E125,Product Development,30s,4.7,Yes
+E126,Product Development,50s+,4.2,Yes
+E127,Product Development,30s,3.7,Yes
+E128,Product Development,20s,3.6,Yes
+E129,Product Development,20s,5,Yes
+E130,Product Development,20s,2.9,Yes
+E131,Product Development,30s,3.4,Yes
+E132,Product Development,20s,3.7,No
+E133,Product Development,30s,3.4,Yes
+E134,Product Development,40s,3.0,Yes
+E135,Product Development,30s,4.4,Yes
+E136,Product Development,20s,3.4,Yes
+E137,Product Development,40s,3.6,Yes
+E138,Product Development,30s,4.5,Yes
+E139,Product Development,30s,3.8,Yes
+E140,Product Development,50s+,2.7,Yes
+E141,Product Development,50s+,3.4,No
+E142,Product Development,30s,3.0,Yes
+E143,Product Development,30s,3.1,No
+E144,Product Development,20s,4.2,Yes
+E145,Production Control,40s,3.0,Yes
+E146,Production Control,50s+,3.9,Yes
+E147,Production Control,20s,3.7,Yes
+E148,Production Control,40s,4.1,Yes
+E149,Production Control,20s,4.0,Yes
+E150,Production Control,40s,4.2,Yes
+E151,Production Control,40s,2.5,No
+E152,Production Control,30s,3.3,No
+E153,Production Control,30s,3.4,Yes
+E154,Production Control,50s+,3.0,Yes
+E155,Production Control,40s,4.9,Yes
+E156,Production Control,20s,4.2,Yes
+E157,Production Control,20s,3.2,Yes
+E158,Production Control,40s,3.7,Yes
+E159,Production Control,20s,3.2,No
+E160,Production Control,30s,4.7,Yes
+E161,Production Control,50s+,3.8,No
+E162,Production Control,20s,4.1,Yes
+E163,Production Control,50s+,4.0,Yes
+E164,Production Control,20s,4.6,Yes
+E165,Production Control,40s,3.4,Yes
+E166,Production Control,30s,3.8,Yes
+E167,Production Control,40s,3.4,Yes
+E168,Production Control,30s,4.9,Yes
+E169,Production Control,40s,2.4,No
+E170,Production Control,30s,3.6,Yes
+E171,Production Control,20s,3.3,Yes
+E172,Production Control,20s,3.7,Yes
+E173,Production Control,30s,3.7,Yes
+E174,Production Control,40s,4.6,Yes
+E175,Production Control,30s,3.3,Yes
+E176,Production Control,20s,4.0,Yes
+E177,Production Control,20s,4.5,Yes
+E178,Production Control,20s,4.4,Yes
+E179,Production Control,50s+,4.4,Yes
+E180,Production Control,30s,2.8,No
+E181,Production Control,30s,3.1,Yes
+E182,Production Control,40s,3.6,Yes
+E183,Production Control,20s,4.0,Yes
+E184,Production Control,40s,4.7,Yes
+E185,Production Control,30s,3.2,Yes
+E186,Production Control,20s,3.1,Yes
+E187,Production Control,30s,3.8,Yes
+E188,Production Control,50s+,3.6,Yes
+E189,Production Control,20s,3.9,Yes
+E190,Production Control,50s+,4.4,Yes
+E191,Production Control,20s,4.7,Yes
+E192,Production Control,20s,3.8,Yes
+E193,Production Control,30s,4.3,Yes
+E194,Production Control,50s+,3.1,Yes
+E195,Production Control,30s,3.3,Yes
+E196,Production Control,30s,5,Yes
+E197,Production Control,20s,3.1,Yes
+E198,Production Control,40s,3.1,Yes
+E199,Production Control,50s+,2.1,No
+E200,Production Control,20s,3.8,Yes
+E201,Production Control,50s+,4.9,Yes
+E202,Production Control,30s,3.9,Yes
+E203,Production Control,30s,3.6,No
+E204,Production Control,40s,2.8,No
+E205,Production Control,50s+,4.1,Yes
+E206,Production Control,50s+,2.9,Yes
+E207,Administration,30s,4.0,Yes
+E208,Administration,50s+,4.8,Yes
+E209,Administration,30s,3.2,Yes
+E210,Administration,50s+,4.5,Yes
+E211,Administration,40s,2.3,Yes
+E212,Administration,30s,3.5,Yes
+E213,Administration,40s,4.0,Yes
+E214,Administration,20s,3.2,Yes
+E215,Administration,40s,3.2,Yes
+E216,Administration,20s,3.2,Yes
+E217,Administration,40s,2.4,No
+E218,Administration,40s,3.4,Yes
+E219,Administration,30s,4.2,No
+E220,Administration,30s,3.7,Yes
+E221,Administration,50s+,4.0,Yes
+E222,Administration,20s,3.0,Yes
+E223,Administration,40s,4.6,Yes
+E224,Administration,20s,4.3,Yes
+E225,Administration,40s,3.2,Yes
+E226,Administration,50s+,3.6,Yes
+E227,Administration,40s,3.4,Yes
+E228,Administration,30s,3.4,Yes
+E229,Administration,30s,4.2,Yes
+E230,Administration,40s,3.1,No
+E231,Administration,50s+,3.9,Yes
+E232,Administration,20s,3.2,No
+E233,Administration,50s+,3.6,Yes
+E234,Administration,30s,3.9,No
+E235,Administration,20s,4.9,Yes
+E236,Administration,20s,3.2,Yes
+E237,Administration,20s,3.2,Yes
+E238,Administration,40s,3.4,Yes
+E239,Administration,40s,3.0,Yes
+E240,Administration,20s,4.0,No
+E241,Administration,40s,3.3,No
+E242,Administration,40s,3.1,Yes
+E243,Administration,40s,3.1,No
+E244,Administration,30s,3.1,Yes
+E245,Administration,30s,3.3,Yes
+E246,Administration,40s,3.3,Yes
+E247,Administration,20s,4.4,Yes
+E248,Administration,30s,3.2,Yes
+E249,Administration,50s+,3.3,Yes
+E250,Administration,40s,3.1,Yes
+E251,Administration,20s,4.5,Yes
+E252,Administration,50s+,3.5,Yes
+E253,Administration,50s+,3.5,No
+E254,Administration,50s+,4.5,Yes
+E255,Administration,40s,4.4,Yes
+E256,Administration,30s,3.1,Yes
+E257,Administration,30s,3.9,Yes
+E258,Administration,40s,4.2,Yes
+E259,Digital & IT,20s,4.0,Yes
+E260,Digital & IT,30s,3.8,Yes
+E261,Digital & IT,40s,3.0,No
+E262,Digital & IT,50s+,4.6,Yes
+E263,Digital & IT,30s,3.6,Yes
+E264,Digital & IT,40s,3.7,Yes
+E265,Digital & IT,40s,2.9,Yes
+E266,Digital & IT,30s,3.7,No
+E267,Digital & IT,40s,3.7,No
+E268,Digital & IT,20s,2.9,Yes
+E269,Digital & IT,30s,4.1,Yes
+E270,Digital & IT,30s,3.0,No
+E271,Digital & IT,50s+,2.7,Yes
+E272,Digital & IT,40s,3.3,Yes
+E273,Digital & IT,50s+,3.6,Yes
+E274,Digital & IT,20s,3.2,Yes
+E275,Digital & IT,30s,3.6,Yes
+E276,Digital & IT,30s,3.8,Yes
+E277,Marketing,20s,4.1,Yes
+E278,Marketing,20s,3.7,Yes
+E279,Marketing,30s,4.5,Yes
+E280,Marketing,50s+,3.9,No
+E281,Marketing,20s,3.6,Yes
+E282,Marketing,50s+,3.5,Yes
+E283,Marketing,30s,2.3,Yes
+E284,Marketing,40s,3.2,No
+E285,Marketing,40s,4.5,Yes
+E286,Marketing,40s,3.7,Yes
+E287,Marketing,40s,3.9,Yes
+E288,Marketing,30s,3.5,Yes
+E289,Marketing,20s,3.1,Yes
+E290,Marketing,20s,4.1,Yes
+E291,Marketing,50s+,3.4,Yes
+E292,Marketing,30s,4.0,Yes
+E293,Marketing,40s,3.5,Yes
+E294,Marketing,20s,3.7,No
+E295,Marketing,30s,3.4,Yes
+E296,Marketing,20s,3.6,Yes
+E297,Marketing,40s,3.3,No
+E298,Marketing,50s+,4.4,Yes
+E299,Marketing,40s,2.5,No
+E300,Marketing,30s,4.1,Yes
