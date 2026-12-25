@@ -15,7 +15,7 @@
 
 ## Look
 
-- Size: documents for the screen are 1600×900; documents to hand out are 1240×1754 (portrait, letter/A4). No scrolling
+- Size: documents for the screen are 1600×900; documents to hand out are portrait, 1275×1650 for US Letter or 1240×1754 for A4. No scrolling
 - Use the whole canvas. The graphic is the star and takes 60-80% of the page. Whitespace exists to set off the graphic
 - Choose the colors for each document. The ground can be bold (deep navy, ink black, deep green, a vivid field of color, black).
 - "Glowing gold or orange lines on a deep navy ground" is the new default that an AI reaches for when asked to be bold. Every piece ends up with the same face, so use it only when the content calls for it (night, light, the dignity of a ceremony). Start from what the material is about (the season, the industry, paper or screen, good news or bad news) when choosing colors. Consider paper-colored or white grounds, vivid fields of color, and deep green, plum, or slate-blue grounds too, and give the three drafts different grounds
@@ -43,4 +43,5 @@
 ## Change log
 
 - 2026-11-24: Added the line warning that "glowing gold or orange lines on a deep navy ground" is a new default (see Chapter 2)
+- 2026-12-25: Corrected the handout size (1240×1754 is A4 only)
 - (When you change a rule, add one line here with the date and the reason)
